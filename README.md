@@ -1,6 +1,8 @@
+
+
 ## 1. 简介
 
-基于Android10的API，通过Frida对Arm64位的libart.so进行hook,追宗`Java->Java`, `Java->JNI`, `JNI->Java`, `JNI->JNI`。
+基于Android10的API，通过Frida对Arm64位的libart.so进行hook,追踪`Java->Java`, `Java->JNI`, `JNI->Java`, `JNI->JNI`。
 
 假设存在以下调用代码：
 
@@ -101,7 +103,7 @@ Java_com_example_myapplication_MainActivity_testFromJNI(
 
 
 
-追宗结果：
+追踪结果：
 
 ![image-20250604150227903](./README.assets/image-20250604150227903.png)
 
